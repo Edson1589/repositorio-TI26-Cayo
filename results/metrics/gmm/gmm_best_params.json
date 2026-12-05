@@ -1,0 +1,21 @@
+{
+  "n_components": 8,
+  "covariance_type": "diag",
+  "max_iter": 300,
+  "n_init": 5,
+  "random_state": 42,
+  "reg_covar": 1e-05,
+  "tol": 0.001,
+  "search_n": 12000,
+  "search_silhouette_n": 2000,
+  "component_order": [
+    6,
+    1,
+    2,
+    3,
+    0,
+    7,
+    4,
+    5
+  ]
+}
