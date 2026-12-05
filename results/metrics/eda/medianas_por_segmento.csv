@@ -1,0 +1,5 @@
+customer_segment,monthly_transaction_count,app_logins_frequency,feature_usage_diversity,satisfaction_score,churn_probability
+inactive,2.0,22.0,2.0,4.0,0.3556513731857817
+occasional,2.0,22.0,2.0,4.0,0.3537062695413289
+power,2.0,22.0,2.0,4.0,0.3537062695413289
+regular,2.0,22.0,2.0,4.0,0.3542403702542377
