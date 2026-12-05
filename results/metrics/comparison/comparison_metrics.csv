@@ -1,0 +1,17 @@
+modelo,metrica,valor,unidad,evaluacion
+KNN,accuracy,0.32139558748075936,proporción,Prueba: 9745 clientes
+KNN,precision_macro,0.2524241102469382,proporción,Prueba: 9745 clientes
+KNN,recall_macro,0.25169502727466,proporción,Prueba: 9745 clientes
+KNN,f1_macro,0.2448436616200947,proporción,Prueba: 9745 clientes
+KNN,roc_auc_ovr_macro,0.5002403038381054,proporción,Prueba: 9745 clientes
+KNN,cv_f1_macro,0.24943649830801543,proporción,Validación cruzada de entrenamiento
+GMM,n_components,8.0,componentes,Ajuste exploratorio: 48723 clientes
+GMM,bic,498859.62203731335,criterio,Ajuste exploratorio: 48723 clientes
+GMM,aic,497672.4446629396,criterio,Ajuste exploratorio: 48723 clientes
+GMM,silhouette_sample,0.039427177598682785,coeficiente,Muestra: 5000 clientes
+GMM,mean_max_probability,0.8767433421579468,proporción,Ajuste exploratorio: 48723 clientes
+Monte Carlo,mean_reward,8.798548436294196,utilidad simulada,Evaluación: 20000 episodios simulados
+Monte Carlo,mean_discounted_return,7.800215222314784,utilidad simulada,Evaluación: 20000 episodios simulados
+Monte Carlo,conversion_rate,0.4549267507120624,proporción por interacción,Evaluación: 20000 episodios simulados
+Monte Carlo,retention_rate,0.6343,proporción por episodio,Evaluación: 20000 episodios simulados
+Monte Carlo,mean_cost,4.59392,utilidad simulada,Evaluación: 20000 episodios simulados

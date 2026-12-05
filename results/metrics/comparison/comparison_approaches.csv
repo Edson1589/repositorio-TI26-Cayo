@@ -1,0 +1,4 @@
+modelo,objetivo,resultado,limitacion,utilidad
+KNN,Clasificar segmentos conocidos,Categoría predicha,Baja discriminación; etiquetas de construcción desconocida,Exploración de clasificación; no desplegar
+GMM,Descubrir perfiles,Componentes y probabilidades,Solapamiento y falta de validación externa,Perfilamiento descriptivo y entrada del simulador
+Monte Carlo,Aprender acciones de fidelización,Política estado-acción,Supuestos simulados; inferior a personalizada fija,Experimentar con estrategias y costos
