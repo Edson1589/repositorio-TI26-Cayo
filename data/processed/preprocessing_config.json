@@ -1,0 +1,46 @@
+{
+  "random_state": 42,
+  "test_size": 0.2,
+  "id": "customer_id",
+  "target": "customer_segment",
+  "knn_features": [
+    "monthly_transaction_count",
+    "average_transaction_value",
+    "app_logins_frequency",
+    "feature_usage_diversity",
+    "active_products",
+    "customer_tenure",
+    "satisfaction_score",
+    "weekend_transaction_ratio",
+    "preferred_transaction_type"
+  ],
+  "gmm_features": [
+    "monthly_transaction_count",
+    "average_transaction_value",
+    "app_logins_frequency",
+    "feature_usage_diversity",
+    "active_products",
+    "customer_tenure",
+    "satisfaction_score",
+    "weekend_transaction_ratio"
+  ],
+  "log1p_features": [
+    "monthly_transaction_count",
+    "average_transaction_value"
+  ],
+  "other_numeric_features": [
+    "app_logins_frequency",
+    "feature_usage_diversity",
+    "active_products",
+    "customer_tenure",
+    "satisfaction_score",
+    "weekend_transaction_ratio"
+  ],
+  "categorical_features": [
+    "preferred_transaction_type"
+  ],
+  "knn_csv_transformed": false,
+  "gmm_csv_transformed": true,
+  "scaling": "StandardScaler",
+  "encoding": "OneHotEncoder(handle_unknown=ignore)"
+}
