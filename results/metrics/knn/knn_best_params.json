@@ -1,0 +1,25 @@
+{
+  "best_params": {
+    "knn__metric": "euclidean",
+    "knn__n_neighbors": 5
+  },
+  "cv_f1_macro": 0.24943649830801543,
+  "cv_folds": 5,
+  "random_state": 42,
+  "train_rows": 38978,
+  "test_rows": 9745,
+  "features": [
+    "monthly_transaction_count",
+    "average_transaction_value",
+    "app_logins_frequency",
+    "feature_usage_diversity",
+    "active_products",
+    "customer_tenure",
+    "satisfaction_score",
+    "weekend_transaction_ratio",
+    "preferred_transaction_type"
+  ],
+  "weights": "uniform",
+  "algorithm": "kd_tree",
+  "scikit_learn_version": "1.9.1"
+}
